@@ -93,11 +93,6 @@ class GoogleMapBasic extends Extension
         if (count($include) && in_array($this->getOwner()->ClassName, $include, true)) {
             return true;
         }
-
-        if (count($exclude) && ! in_array($this->getOwner()->ClassName, $exclude, true)) {
-            return true;
-        }
-
-        return false;
+        return count($exclude) && ! in_array($this->getOwner()->ClassName, $exclude, true);
     }
 }
