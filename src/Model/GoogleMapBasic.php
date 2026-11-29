@@ -85,19 +85,19 @@ class GoogleMapBasic extends Extension
             user_error('include or exclude classes is NOT an array', E_USER_NOTICE);
             return true;
         }
-        
+
         if ($include === [] && $exclude === []) {
             return true;
         }
-        
+
         if (count($include) && in_array($this->getOwner()->ClassName, $include, true)) {
             return true;
         }
-        
+
         if (count($exclude) && ! in_array($this->getOwner()->ClassName, $exclude, true)) {
             return true;
         }
-        
+
         return false;
     }
 }
